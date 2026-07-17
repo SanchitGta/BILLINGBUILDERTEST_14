@@ -1,0 +1,14 @@
+{
+  "name": "@billingbuilder/razorpay-client",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "jest"
+  },
+  "dependencies": {
+    "razorpay": "^2.9.4"
+  }
+}
